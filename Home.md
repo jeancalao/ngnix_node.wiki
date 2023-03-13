@@ -1,0 +1,4 @@
+# Full Cycle Developer 
+## Desafio 2 - Utilizando o NGINC como proxy reverso, permitir inserir e listar dados de um banco criado com MYSQL, através de uma aplicação NODE
+
+Ao baixar o arquivo docker-compose.yaml deste reposítório, já deverá criar toda a estrutura necessária para que, acessando a página localhost:3000, insira informações no banco de dados MYSQL e liste estes dados em uma tabela dentro da página index.js.
